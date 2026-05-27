@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routervalculate",
+        "uuid": 6819860,
+        "checksum": "rohp38"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}

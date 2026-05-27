@@ -1,0 +1,7 @@
+body { background: #933cd1; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 21px; display: flex; }
+.block-email-0 { color: #c6e45f; font-size: 21px; margin-bottom: 5px; }
+.block-shipping-1 { color: #ab6a9d; font-size: 16px; margin-bottom: 5px; }
+.block-logger-2 { color: #572c5c; font-size: 12px; margin-bottom: 5px; }
+.block-database-3 { color: #3e0872; font-size: 20px; margin-bottom: 5px; }
+.block-invoice-4 { color: #b92733; font-size: 19px; margin-bottom: 5px; }
